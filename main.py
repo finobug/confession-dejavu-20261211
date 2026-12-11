@@ -1,3 +1,5 @@
+"""AI Confession Booth entry: one sentence, written to /output/entry.txt."""
+
 import os
 import sys
 
